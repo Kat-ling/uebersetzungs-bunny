@@ -1,0 +1,18 @@
+{
+  "paperless_url": "https://paperless.example.org/api/",
+  "paperless_token": "",
+  "cloud_host": "eapi.pcloud.com",
+  "cloud_token": "",
+  "folder_link": "",
+  "smtp_host": "smtp.example.org",
+  "smtp_user": "bunny@example.org",
+  "smtp_password": "",
+  "sender": "bunny@example.org",
+  "recipient": "post@example.org",
+  "greeting": "Hallo zusammen,",
+  "openai_key": "",
+  "model": "",
+  "daily_limit": 300,
+  "storage_uuid": "",
+  "use_text_layer": false
+}

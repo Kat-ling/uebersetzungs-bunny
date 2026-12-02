@@ -1,0 +1,29 @@
+[Unit]
+Description=Übersetzungs-Bunny
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+DynamicUser=yes
+StateDirectory=uebersetzungs-bunny
+StateDirectoryMode=0700
+UMask=0077
+LoadCredential=bunny.json:/etc/uebersetzungs-bunny/bunny.json
+ExecStart=/opt/uebersetzungs-bunny/.venv/bin/python -B /opt/uebersetzungs-bunny/worker.py
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+MemoryMax=1G
+TasksMax=32
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target
