@@ -60,4 +60,8 @@ Die SQLite-Datenbanken gehören zur Dienstinstanz und sollten nur bei gestopptem
 
 Der Offline-Test lief unter Python 3.12.16 mit PyMuPDF 1.26.6 (MuPDF 1.26.11) und Tesseract 5.5.0. Dieser ältere Parser diente ausschließlich synthetischen Testdateien. Für die Neuinstallation ist PyMuPDF 2.2 festgelegt. Diese Version und das systemd-Deployment sind auf der Zielplattform noch zu testen. Vor dem Dienststart die Tests im Ziel-venv wiederholen. Die zugehörigen nativen Bibliotheken und deren Sicherheitsmeldungen separat prüfen. Der Worker prüft die geladene MuPDF-Version beim Start und stoppt bei Versionen bis einschließlich 1.28.5 (CVE-2026-112036). Ein Betrieb mit beliebigen Mailanhängen setzt regelmäßige Sicherheitsupdates voraus.
 
-Die Python-Abhängigkeit PyMuPDF bindet den nativen PDF-Parser MuPDF ein. Für die Installation auf der Zielplattform aktuelle kompatible Räder und die Sicherheitsupdates der Distribution prüfen. Die Abhängigkeiten werden separat installiert. Die Lizenzentscheidung für diesen lokalen Veröffentlichungskandidaten ist offen. PyMuPDF wird vom Anbieter unter AGPL oder einer kommerziellen Lizenz angeboten (https://pymupdf.readthedocs.io/en/latest/about.html).
+Die Python-Abhängigkeit PyMuPDF bindet den nativen PDF-Parser MuPDF ein. Für die Installation auf der Zielplattform aktuelle kompatible Räder und die Sicherheitsupdates der Distribution prüfen. Die Abhängigkeiten werden separat installiert. PyMuPDF wird vom Anbieter unter AGPL oder einer kommerziellen Lizenz angeboten (https://pymupdf.readthedocs.io/en/latest/about.html).
+
+## Lizenz
+
+Der Übersetzungs-Bunny einschließlich des synthetischen Testscans steht unter der GNU Affero General Public License, Version 3 (SPDX: `AGPL-3.0-only`). Der vollständige Lizenztext steht in [LICENSE](LICENSE).
